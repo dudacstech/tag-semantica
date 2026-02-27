@@ -1,0 +1,130 @@
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    position: relative;
+    width: 90%;
+    height: 800px;
+    background-color: rgb(246, 246, 248);
+    margin: auto;
+}
+
+body {
+    font-size: 10px;
+    font-family: verdana;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#cabecalho {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(133, 233, 27);
+    text-align: center;
+}
+
+#esquerdo {
+    position: relative;
+    width: 30%;
+    height: 450px;
+    background-color: rgb(108, 245, 255);
+    float: left;
+    z-index: 3;
+}
+
+#tagnav {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 370px;
+    height: 200px;
+    background-color: rgb(249, 250, 250);
+}
+
+#tagaside {
+    position: absolute;
+    top: 230px;
+    left: 20px;
+    width: 370px;
+    height: 2px;
+    background-color: rgb(249, 250, 250);
+}
+
+#direita {
+    position: relative;
+    width: 70%;
+    height: 450px;
+    background-color: rgb(133, 0, 199);
+    float: left;
+
+}
+
+#fundobranco {
+    position: absolute;
+    top: 10px;
+    left: 420px;
+    width: 930px;
+    height: 440px;
+    background-color: white;
+    z-index: 2;
+}
+
+#tagaside {
+    position: absolute;
+    top: 230px;
+    left: 20px;
+    width: 370px;
+    height: 200px;
+    background-color: rgb(249, 250, 250);
+}
+
+#footer {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(28, 13, 13);
+    color: white;
+    text-align: center;
+    clear: left;
+    text-align: left;
+}
+
+#menu {
+    position: relative;
+    width: 930px;
+    height: 40px;
+    background-color: rgb(108, 245, 255);
+    z-index: 3;
+    margin: auto;
+    color: black;
+    text-align: center;
+    font-weight: 900;
+    font-size: 25px;
+    line-height: 40px;
+}
+
+#autor {
+    position: absolute;
+    top: 80px;
+    left: 12px;
+    width: 930px;
+    height: 150px;
+    background-color: rgb(193, 62, 99);
+    z-index: 3;
+}
+
+#artigo {
+    position: absolute;
+    top: 240px;
+    left: 12px;
+    width: 930px;
+    height: 190px;
+    background-color: rgb(191, 179, 244);
+    z-index: 3;
+}
